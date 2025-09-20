@@ -1,0 +1,136 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #4adcf2;
+    color: #333;
+}
+
+.header {
+    display: flex; /* Flexbox para alinhar a imagem e o título na mesma linha */
+    align-items: center; /* Alinha verticalmente no centro */
+}
+
+.logo {
+    width: 100px;  /* Define o tamanho da imagem */
+    height: 100px; /* Define o tamanho da imagem */
+    margin-right: 10px; /* Espaço entre a imagem e o título */
+}
+
+h1 {
+    font-size: 24px;  /* Tamanho do título */
+    margin: 0; /* Remove a margem padrão do <h1> */
+}
+
+
+header {
+    background-color: #1a0270;
+    color: yellow;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 3px solid yellow; /* Adiciona a borda preta */
+}
+
+header h1 {
+    font-size: 2.5em;
+}
+
+nav ul {
+    list-style-type: none;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 10px;
+}
+
+nav a {
+    color: yellow;
+    text-decoration: none;
+}
+
+
+#simulacao {
+    margin-bottom: 40px; /* Adiciona 40px de espaço abaixo da última seção */
+}
+
+
+
+h2 {
+    font-size: 1.8em;
+    margin-bottom: 10px;
+}
+
+ul {
+    margin-bottom: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table, th, td {
+    border: 1px solid #ccc;
+}
+
+th, td {
+    padding: 10px;
+    text-align: center;
+}
+
+.simulacao-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 250px;
+    margin: 0 auto;
+}
+
+input[type="range"] {
+    width: 100%;
+}
+
+    footer {
+        margin-top: 80px; /* Adiciona 40px de espaço acima do footer */
+        text-align: center;
+        background-color: #333;
+        color: white;
+        padding: 5px;
+        position: fixed;
+        bottom: 0;
+        width: 100%;
+    }
+    
+    /* Centraliza horizontalmente a imagem */
+.container {
+    text-align: center;
+}
+    
+    .img-example {
+        width: 500px;  /* Largura de 500px */
+        height: 400px; /* Altura de 400px */
+    }
+
+    table {
+        background-color: white;
+    }
+
+    section {
+        margin-bottom: 40px; /* Adiciona 40px de espaço abaixo da section */
+    }
+
+    footer {
+        text-align: center;
+        padding: 10px;
+        background-color: #1a0270;;
+        color: yellow;
+        position: fixed;
+        bottom: 0;
+        width: 100%;
+    }
